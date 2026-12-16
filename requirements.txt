@@ -1,0 +1,8 @@
+lightgbm
+numpy
+optuna
+pandas
+requests
+scipy
+yfinance
+notebook

@@ -1,0 +1,15 @@
+# 환경·비밀 정보
+.env
+*.key
+*_key.json
+# 파이썬·주피터
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+# 수집 데이터·모델 파일
+data/
+models/
+*.csv
